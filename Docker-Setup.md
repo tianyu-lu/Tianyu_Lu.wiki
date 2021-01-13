@@ -1,6 +1,6 @@
-Jan. 12, 2021
-Time: 1 hr
-Objective: Install docker and run the BCB420 container. Start R studio in this container.
+Jan. 12, 2021  
+Time: 1 hr  
+Objective: Install docker and run the BCB420 container. Start R studio in this container.  
 
 ## Installation
 
