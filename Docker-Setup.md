@@ -12,6 +12,6 @@ Run
 
 ```docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2021```
 
-Running R Studio successful.
+Running R Studio successful. Saved files must be in `/projects` otherwise it's not mapped to local harddrive.
 
 ![](https://imgur.com/myPhMC2)
